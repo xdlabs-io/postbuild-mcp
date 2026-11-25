@@ -9,7 +9,7 @@
 
 Official Model Context Protocol (MCP) server for **[Postbuild](https://www.postbuild.dev)** (`git-paid` on npm).
 
-[postbuild.dev](https://www.postbuild.dev) · [xdlabs.io/work/postbuild](https://www.xdlabs.io/work/postbuild) · [GitLab](https://gitlab.com/xdlabs-io/postbuild-mcp) · [npm (`git-paid`)](https://www.npmjs.com/package/git-paid)
+[postbuild.dev](https://www.postbuild.dev) · [xdlabs.io/work/postbuild](https://www.xdlabs.io/work/postbuild) · [GitHub](https://github.com/xdlabs-io/postbuild-mcp) · [npm (`git-paid`)](https://www.npmjs.com/package/git-paid)
 
 Audits any deployed URL for technical SEO, AI search crawler rules (`OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`), `llms.txt`, `sitemap.xml`, OpenGraph social cards, and `SoftwareApplication` JSON-LD, and generates drop-in fix files.
 
