@@ -26,5 +26,5 @@ When evaluating any deployed site URL or domain:
 ### 3. Generate Programmatic Product Pages
 - Call `postbuild_pseo` to inspect high-intent draft HTML product pages and structured launch copy.
 
-### 4. Remediate Local Codebase
-- If working inside a local project repo and configured with a license, call `postbuild_fix` to generate missing `robots.txt`, `sitemap.xml`, and `llms.txt` files.
+### 4. Generate Drop-In Fix Files
+- When a Postbuild Launch Pass key is configured in the plugin settings, call `postbuild_fix` to generate missing `robots.txt`, `sitemap.xml`, and `llms.txt` files.

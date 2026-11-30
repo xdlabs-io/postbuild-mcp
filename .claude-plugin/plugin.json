@@ -1,6 +1,6 @@
 {
   "name": "postbuild",
-  "version": "2.1.28",
+  "version": "2.1.29",
   "description": "Postbuild technical SEO & AI search readiness auditor for live web applications. Checks OAI-SearchBot, ClaudeBot, PerplexityBot, llms.txt, OpenGraph, JSON-LD, and XML sitemaps.",
   "author": {
     "name": "Bennett Moore",
@@ -8,10 +8,6 @@
   },
   "homepage": "https://www.postbuild.dev",
   "repository": "https://github.com/xdlabs-io/postbuild-mcp",
-  "documentationUrl": "https://github.com/xdlabs-io/postbuild-mcp#readme",
-  "supportUrl": "https://github.com/xdlabs-io/postbuild-mcp/issues",
-  "termsOfServiceUrl": "https://www.postbuild.dev/terms",
-  "privacyPolicyUrl": "https://www.postbuild.dev/privacy",
   "license": "MIT",
   "keywords": [
     "seo",
@@ -23,5 +19,15 @@
     "oai-searchbot",
     "sitemap",
     "postbuild"
-  ]
+  ],
+  "userConfig": {
+    "license_key": {
+      "type": "string",
+      "title": "Postbuild Launch Pass Key (Optional)",
+      "description": "Optional Launch Pass key from postbuild.dev to unlock directory dispatch, verification inbox, and drop-in fix generation. Leave blank for free live URL scans.",
+      "sensitive": true,
+      "required": false
+    }
+  },
+  "mcpServers": "./.mcp.json"
 }

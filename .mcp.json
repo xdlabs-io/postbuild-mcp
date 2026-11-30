@@ -2,7 +2,10 @@
   "mcpServers": {
     "postbuild": {
       "type": "http",
-      "url": "https://www.postbuild.dev/api/mcp"
+      "url": "https://www.postbuild.dev/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.license_key}"
+      }
     }
   }
 }
