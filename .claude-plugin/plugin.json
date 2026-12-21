@@ -1,7 +1,7 @@
 {
   "name": "postbuild",
-  "version": "2.1.30",
-  "description": "Postbuild technical SEO & AI search readiness auditor for live web applications. Checks OAI-SearchBot, ClaudeBot, PerplexityBot, llms.txt, OpenGraph, JSON-LD, and XML sitemaps.",
+  "version": "2.1.31",
+  "description": "Technical SEO and AI search readiness auditor for live web apps. Checks AI crawlers, sitemaps, OpenGraph, and JSON-LD, generates fix files, previews launch directory kits, and sends IndexNow search-engine pings when explicitly confirmed.",
   "author": {
     "name": "Bennett Moore",
     "url": "https://www.xdlabs.io"
@@ -24,10 +24,9 @@
     "license_key": {
       "type": "string",
       "title": "Postbuild Launch Pass Key (Optional)",
-      "description": "Optional Launch Pass key from postbuild.dev to unlock directory dispatch, verification inbox, and drop-in fix generation. Leave blank for free live URL scans.",
+      "description": "Optional Launch Pass key from postbuild.dev to unlock full 85-directory dispatch, IndexNow pings, and drop-in fix generation. Leave blank for free live URL scans.",
       "sensitive": true,
       "required": false
     }
-  },
-  "mcpServers": "./.mcp.json"
+  }
 }
