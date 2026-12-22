@@ -7,7 +7,6 @@
     "url": "https://www.xdlabs.io"
   },
   "homepage": "https://www.postbuild.dev",
-  "privacyPolicyUrl": "https://www.postbuild.dev/privacy",
   "repository": "https://github.com/xdlabs-io/postbuild-mcp",
   "license": "MIT",
   "keywords": [
