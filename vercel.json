@@ -1,5 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/mcp", "destination": "https://www.postbuild.dev/api/mcp" }
-  ]
-}
